@@ -37,6 +37,7 @@
   { "language": "en", "name": "bark scorpion", "alts": ["scorpion"] },
   { "language": "en", "name": "house centipede", "alts": ["centipede"] },
   { "language": "en", "name": "peacock", "alts": ["peafowl"] },
+  { "language": "en", "name": "pufferfish", "alts": ["blowfish"]},
   { "language": "en", "name": "ginkgo", "alts": ["gingko"] },
   { "language": "en", "name": "lime", "alts": ["key lime"] },
   {
